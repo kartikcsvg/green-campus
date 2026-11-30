@@ -10,7 +10,9 @@ A bilingual Gujarati and English plant-learning resource for the Green Campus in
 - General botanical characteristics and specimen-observation notes
 - External botanical references for further learning
 - Searchable plant library with Gujarati and English labels
-- Individual bilingual species profiles for *Ipomoea purpurea* and *Ipomoea nil*
+- Plant-library category filters for families and species
+- Individual QR codes on species profiles, generated from each page's current URL
+- Individual bilingual species profiles for *Ipomoea purpurea*, *Ipomoea nil*, *Ipomoea indica* and *Ipomoea alba*
 - QR destination is built relative to the current site location, so it works when hosted under a GitHub Pages project path
 
 ## Repository contents
@@ -22,6 +24,8 @@ A bilingual Gujarati and English plant-learning resource for the Green Campus in
 | `plant-library.html` | Searchable bilingual library of current family and example entries |
 | `ipomoea-purpurea.html` | Gujarati and English species profile for *Ipomoea purpurea* |
 | `ipomoea-nil.html` | Gujarati and English species profile for *Ipomoea nil* |
+| `ipomoea-indica.html` | Gujarati and English species profile for *Ipomoea indica* |
+| `ipomoea-alba.html` | Gujarati and English species profile for *Ipomoea alba* (Moonflower) |
 
 ## Run locally
 
@@ -54,9 +58,11 @@ No license has been added yet. Until the repository owner chooses and adds a lic
 
 ## Photo credits
 
-The Convolvulaceae photo gallery links to files hosted by Wikimedia Commons. Please retain the author attribution and license links shown with each image when reusing or adapting the page:
+The plant profiles and Convolvulaceae photo gallery use files hosted by Wikimedia Commons. Please retain the author attribution and license links shown with each image when reusing or adapting the pages:
 
 - Magnus Manske, *Ipomoea purpurea* flower and plant photographs — CC BY-SA 2.5.
 - Dinesh Valke, *Ipomoea nil* photograph — CC BY-SA 2.0.
+- PapiPijuan, *Ipomoea indica* flower photograph — CC BY-SA 4.0.
+- Epibase, *Ipomoea alba* photograph — CC BY 3.0.
 
 The images are examples of different species within the family, not a single-species photo set. See each linked Commons file page for full attribution and license terms.
