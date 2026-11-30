@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f32">
+  <meta name="description" content="Explore the Green Campus bilingual Gujarati and English plant learning library at GSC Valod.">
+  <title>Plant Library | Green Campus – GSC Valod</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#173f32;--leaf:#2f7054;--mint:#eaf3ec;--cream:#faf9f4;--ink:#24332c;--muted:#68766e;--gold:#c79b55;--line:#dce7dd;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans","Noto Sans Gujarati",sans-serif;line-height:1.65}
+    a{color:inherit}.hero{background:linear-gradient(125deg,#12382d,#28664b);color:#fff;padding:22px max(22px,calc((100% - 1120px)/2)) 58px}
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.brand{font-weight:700;letter-spacing:.04em}.nav a{display:inline-block;color:#eff8ef;text-decoration:none;border:1px solid #ffffff55;padding:8px 13px;border-radius:999px;font-size:.88rem;margin-left:6px}
+    .hero-content{padding-top:48px;max-width:760px}.eyebrow{color:#d7e9d9;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;font-weight:700}
+    h1{font:700 clamp(2.5rem,7vw,4.5rem)/1.08 "Playfair Display",serif;margin:12px 0}.hero p{color:#e0eee4;max-width:650px;font-size:1.05rem}
+    main{max-width:1120px;margin:-25px auto 0;padding:0 22px 70px;position:relative}
+    .tools{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 12px 35px #183c2c12}
+    .search-label{display:block;font-weight:700;color:var(--forest);margin-bottom:8px}
+    .search-row{display:flex;gap:10px}.search-row input{flex:1;min-width:0;border:1px solid #b9cbbd;border-radius:12px;padding:14px 15px;font:inherit;font-size:1rem;color:var(--ink);background:#fff}
+    .search-row input:focus{outline:3px solid #b8d9c2;outline-offset:2px}
+    .count{color:var(--muted);font-size:.9rem;margin:12px 0 0}
+    .section-title{font:700 clamp(1.6rem,4vw,2.2rem) "Playfair Display",serif;color:var(--forest);margin:34px 0 14px}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #183c2c0a;display:flex;flex-direction:column}
+    .card-body{padding:20px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+    .tag{display:inline-block;background:var(--mint);color:var(--leaf);border-radius:999px;padding:4px 10px;font-size:.76rem;font-weight:700}
+    .card h3{font:700 1.35rem "Playfair Display",serif;color:var(--forest);margin:12px 0 5px}
+    .gu{font-family:"Noto Sans Gujarati",sans-serif}.muted{color:var(--muted);margin:5px 0 14px}
+    .card-link{display:inline-block;margin-top:auto;text-decoration:none;background:var(--forest);color:#fff;padding:10px 15px;border-radius:999px;font-weight:700}
+    .empty{display:none;background:#fff;border:1px dashed #9ab6a0;border-radius:16px;padding:22px;text-align:center;color:var(--muted);margin-top:16px}
+    .note{margin-top:24px;background:#fff8e9;border-left:4px solid var(--gold);padding:14px 17px;border-radius:0 12px 12px 0;color:#5d513e}
+    footer{text-align:center;background:var(--forest);color:#e7f1e9;padding:25px 15px}
+    @media(max-width:650px){.hero{padding-bottom:50px}.cards{grid-template-columns:1fr}.search-row{display:block}.search-row input{width:100%}.nav{display:flex;gap:6px;flex-wrap:wrap}.nav a{margin:0}main{padding-left:14px;padding-right:14px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="topbar">
+      <div class="brand">GSC VALOD · GREEN CAMPUS</div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="qr.html">QR page</a>
+        <a href="convolvulaceae.html">Family guide</a>
+      </nav>
+    </div>
+    <div class="hero-content">
+      <div class="eyebrow">Green Campus · વનસ્પતિ અભ્યાસ</div>
+      <h1>Plant Library</h1>
+      <p>Explore plant families and examples in Gujarati and English. Search by family or scientific name to find the learning guide.</p>
+      <p class="gu" lang="gu">ગુજરાતી અને અંગ્રેજીમાં વનસ્પતિ કુળો અને તેનાં ઉદાહરણો વિશે જાણો. કુળ અથવા વૈજ્ઞાનિક નામથી શોધો.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="tools" aria-label="Plant search">
+      <label class="search-label" for="plantSearch">Search plants · વનસ્પતિ શોધો</label>
+      <div class="search-row">
+        <input id="plantSearch" type="search" placeholder="Try Convolvulaceae, Ipomoea..." autocomplete="off">
+      </div>
+      <p class="count" id="resultCount" aria-live="polite">Showing 3 learning entries</p>
+    </section>
+
+    <h2 class="section-title">Explore the collection · સંગ્રહ જુઓ</h2>
+    <section class="cards" id="plantCards" aria-label="Plant learning entries">
+      <article class="card" data-search="convolvulaceae morning glory family convolvulaceae કોન્વોલ્વ્યુલેસી વેલ ફનલ આકાર">
+        <div class="card-body">
+          <span class="tag">Plant family · વનસ્પતિ કુળ</span>
+          <h3>Convolvulaceae</h3>
+          <p class="gu" lang="gu">મોર્નિંગ ગ્લોરી કુળ</p>
+          <p class="muted">A family guide to common characteristics, flower forms and specimen observation.</p>
+          <a class="card-link" href="convolvulaceae.html">Open family guide →</a>
+        </div>
+      </article>
+      <article class="card" data-search="ipomoea purpurea purple morning glory flower convolvulaceae">
+        <div class="card-body">
+          <span class="tag">Example genus member · ઉદાહરણ</span>
+          <h3><em>Ipomoea purpurea</em></h3>
+          <p class="gu" lang="gu">જાંબલી મોર્નિંગ ગ્લોરીનું ઉદાહરણ</p>
+          <p class="muted">A photographed example in the Convolvulaceae family gallery. Species profile is not yet available.</p>
+          <a class="card-link" href="convolvulaceae.html#photo-gallery">View photo in family guide →</a>
+        </div>
+      </article>
+      <article class="card" data-search="ipomoea nil morning glory convolvulaceae">
+        <div class="card-body">
+          <span class="tag">Example genus member · ઉદાહરણ</span>
+          <h3><em>Ipomoea nil</em></h3>
+          <p class="gu" lang="gu">મોર્નિંગ ગ્લોરીનું બીજું ઉદાહરણ</p>
+          <p class="muted">A photographed example in the Convolvulaceae family gallery. Species profile is not yet available.</p>
+          <a class="card-link" href="convolvulaceae.html#photo-gallery">View photo in family guide →</a>
+        </div>
+      </article>
+    </section>
+    <p class="empty" id="emptyState">No matching entries found. Try another family or scientific name.<br><span class="gu" lang="gu">મેળ ખાતી માહિતી મળી નથી. બીજું નામ લખો.</span></p>
+
+    <div class="note"><strong>Collection status:</strong> This is the first version of the library. Species entries currently link to the family guide; individual species profiles will be added only after their information and references are checked.</div>
+  </main>
+
+  <footer><strong>GSC Valod Green Campus</strong><br>Plant Information Series · Gujarati + English</footer>
+  <script>
+    const searchInput = document.getElementById("plantSearch");
+    const cards = Array.from(document.querySelectorAll(".card"));
+    const count = document.getElementById("resultCount");
+    const empty = document.getElementById("emptyState");
+
+    function filterPlants() {
+      const query = searchInput.value.trim().toLocaleLowerCase();
+      let visible = 0;
+      cards.forEach((card) => {
+        const searchableText = (card.dataset.search + " " + card.textContent).toLocaleLowerCase();
+        const matches = searchableText.includes(query);
+        card.hidden = !matches;
+        if (matches) visible += 1;
+      });
+      count.textContent = query
+        ? visible + " matching entr" + (visible === 1 ? "y" : "ies")
+        : "Showing " + visible + " learning entries";
+      empty.style.display = visible === 0 ? "block" : "none";
+    }
+
+    searchInput.addEventListener("input", filterPlants);
+  </script>
+</body>
+</html>
