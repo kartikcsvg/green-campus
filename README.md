@@ -9,6 +9,7 @@ A bilingual Gujarati and English plant-learning resource for the Green Campus in
 - Convolvulaceae family information page with a modern botanical design
 - General botanical characteristics and specimen-observation notes
 - External botanical references for further learning
+- Searchable plant library with Gujarati and English labels
 - QR destination is built relative to the current site location, so it works when hosted under a GitHub Pages project path
 
 ## Repository contents
@@ -17,6 +18,7 @@ A bilingual Gujarati and English plant-learning resource for the Green Campus in
 | --- | --- |
 | `qr.html` | Landing page with a QR code and a direct link to the plant guide |
 | `convolvulaceae.html` | Gujarati and English educational guide to the Convolvulaceae family |
+| `plant-library.html` | Searchable bilingual library of current family and example entries |
 
 ## Run locally
 
