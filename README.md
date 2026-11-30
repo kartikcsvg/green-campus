@@ -1,6 +1,19 @@
+<div align="center">
+
 # Green Campus – GSC Valod
 
+[![MIT License](https://img.shields.io/github/license/kartikcsvg/green-campus?style=for-the-badge)](LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/kartikcsvg/green-campus?style=for-the-badge)](https://github.com/kartikcsvg/green-campus/issues)
+[![GitHub pull requests](https://img.shields.io/github/issues-pr/kartikcsvg/green-campus?style=for-the-badge)](https://github.com/kartikcsvg/green-campus/pulls)
+[![Open in browser](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2f7054?style=for-the-badge)](https://kartikcsvg.github.io/green-campus/qr.html)
+
 A bilingual Gujarati and English plant-learning resource for the Green Campus initiative at Government Science College, Valod.
+
+</div>
+
+## Preview
+
+The live website is available here: **[Open Green Campus](https://kartikcsvg.github.io/green-campus/qr.html)**. Screenshots will be added after the next browser/device capture; no placeholder images are used.
 
 ## Current features
 
@@ -50,7 +63,12 @@ The plant guide summarizes family-level characters. Characteristics can vary amo
 
 ## Contributions
 
-Issues and pull requests for corrections, accessibility, documentation, and useful plant-learning improvements are welcome. Please explain the proposed change and include supporting references for botanical edits.
+Contributions for botanical accuracy, accessibility, documentation, and useful plant-learning improvements are welcome.
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+- Use the [bug report template](https://github.com/kartikcsvg/green-campus/issues/new?template=bug_report.md) to report problems.
+- Use the [feature request template](https://github.com/kartikcsvg/green-campus/issues/new?template=feature_request.md) to suggest improvements.
+- For security concerns, follow [SECURITY.md](SECURITY.md) and do not post vulnerabilities in public issues.
 
 ## License
 
