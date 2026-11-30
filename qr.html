@@ -345,59 +345,27 @@
     <!-- ================= QR SCRIPT ================= -->
 
     <script>
+        // Build the information-page URL relative to this page.
+        // This works on GitHub Pages and when the project is hosted elsewhere.
+        const INFORMATION_PAGE_URL = new URL("convolvulaceae.html", window.location.href).href;
 
-        /*
-        ============================================================
-        IMPORTANT
-        ============================================================
+        const qrContainer = document.getElementById("qrcode");
+        const infoButton = document.getElementById("infoButton");
 
-        AFTER YOU HOST YOUR WEBSITE ONLINE,
-        PUT YOUR REAL PUBLIC URL BELOW.
+        infoButton.href = INFORMATION_PAGE_URL;
 
-        Example:
-
-        https://yourusername.github.io/gsc-valod/convolvulaceae.html
-
-        ============================================================
-        */
-
-
-        const INFORMATION_PAGE_URL =
-            "https://yourusername.github.io/gsc-valod/convolvulaceae.html";
-
-
-        /*
-        CREATE QR CODE
-        */
-
-
-        new QRCode(
-            document.getElementById("qrcode"),
-            {
+        if (typeof QRCode !== "undefined") {
+            new QRCode(qrContainer, {
                 text: INFORMATION_PAGE_URL,
-
                 width: 520,
-
                 height: 520,
-
                 colorDark: "#741414",
-
                 colorLight: "#ffffff",
-
                 correctLevel: QRCode.CorrectLevel.H
-            }
-        );
-
-
-        /*
-        DIRECT BUTTON LINK
-        */
-
-
-        document
-            .getElementById("infoButton")
-            .href = INFORMATION_PAGE_URL;
-
+            });
+        } else {
+            qrContainer.textContent = "QR code library could not load. Use the View Full Information link below.";
+        }
     </script>
 
 </body>
