@@ -22,6 +22,11 @@
     .search-row{display:flex;gap:10px}.search-row input{flex:1;min-width:0;border:1px solid #b9cbbd;border-radius:12px;padding:14px 15px;font:inherit;font-size:1rem;color:var(--ink);background:#fff}
     .search-row input:focus{outline:3px solid #b8d9c2;outline-offset:2px}
     .count{color:var(--muted);font-size:.9rem;margin:12px 0 0}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .filter-btn{border:1px solid #b9cbbd;background:#fff;color:var(--forest);padding:8px 13px;border-radius:999px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+    .filter-btn[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:#fff}
+    .filter-btn:focus-visible{outline:3px solid #b8d9c2;outline-offset:2px}
+    .card[hidden]{display:none}
     .section-title{font:700 clamp(1.6rem,4vw,2.2rem) "Playfair Display",serif;color:var(--forest);margin:34px 0 14px}
     .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
     .card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #183c2c0a;display:flex;flex-direction:column}
@@ -59,12 +64,17 @@
       <div class="search-row">
         <input id="plantSearch" type="search" placeholder="Try Convolvulaceae, Ipomoea..." autocomplete="off">
       </div>
-      <p class="count" id="resultCount" aria-live="polite">Showing 3 learning entries</p>
+      <div class="filters" role="group" aria-label="Filter by entry type">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All · બધા</button>
+        <button class="filter-btn" type="button" data-filter="family" aria-pressed="false">Families · કુળ</button>
+        <button class="filter-btn" type="button" data-filter="species" aria-pressed="false">Species · જાતિઓ</button>
+      </div>
+      <p class="count" id="resultCount" aria-live="polite">Showing 5 learning entries</p>
     </section>
 
     <h2 class="section-title">Explore the collection · સંગ્રહ જુઓ</h2>
     <section class="cards" id="plantCards" aria-label="Plant learning entries">
-      <article class="card" data-search="convolvulaceae morning glory family convolvulaceae કોન્વોલ્વ્યુલેસી વેલ ફનલ આકાર">
+      <article class="card" data-type="family" data-search="convolvulaceae morning glory family convolvulaceae કોન્વોલ્વ્યુલેસી વેલ ફનલ આકાર">
         <div class="card-body">
           <span class="tag">Plant family · વનસ્પતિ કુળ</span>
           <h3>Convolvulaceae</h3>
@@ -73,7 +83,7 @@
           <a class="card-link" href="convolvulaceae.html">Open family guide →</a>
         </div>
       </article>
-      <article class="card" data-search="ipomoea purpurea purple morning glory flower convolvulaceae">
+      <article class="card" data-type="species" data-search="ipomoea purpurea purple common morning glory flower convolvulaceae">
         <div class="card-body">
           <span class="tag">Example genus member · ઉદાહરણ</span>
           <h3><em>Ipomoea purpurea</em></h3>
@@ -82,7 +92,7 @@
           <a class="card-link" href="ipomoea-purpurea.html">Open species profile →</a>
         </div>
       </article>
-      <article class="card" data-search="ipomoea nil morning glory convolvulaceae japanese morning glory">
+      <article class="card" data-type="species" data-search="ipomoea nil morning glory convolvulaceae japanese morning glory">
         <div class="card-body">
           <span class="tag">Species profile · જાતિ પરિચય</span>
           <h3><em>Ipomoea nil</em></h3>
@@ -91,10 +101,30 @@
           <a class="card-link" href="ipomoea-nil.html">Open species profile →</a>
         </div>
       </article>
+
+      <article class="card" data-type="species" data-search="ipomoea indica blue morning glory convolvulaceae વાદળી">
+        <div class="card-body">
+          <span class="tag">Species profile · જાતિ પરિચય</span>
+          <h3><em>Ipomoea indica</em></h3>
+          <p class="gu" lang="gu">વાદળી મોર્નિંગ ગ્લોરી</p>
+          <p class="muted">A climbing perennial with blue-violet flowers; native to tropical and subtropical America.</p>
+          <a class="card-link" href="ipomoea-indica.html">Open species profile →</a>
+        </div>
+      </article>
+
+      <article class="card" data-type="species" data-search="ipomoea alba moonflower night blooming white flower convolvulaceae મૂનફ્લાવર">
+        <div class="card-body">
+          <span class="tag">Species profile · જાતિ પરિચય</span>
+          <h3><em>Ipomoea alba</em></h3>
+          <p class="gu" lang="gu">મૂનફ્લાવર</p>
+          <p class="muted">A climbing vine with large, fragrant white flowers that open at night.</p>
+          <a class="card-link" href="ipomoea-alba.html">Open species profile →</a>
+        </div>
+      </article>
     </section>
     <p class="empty" id="emptyState">No matching entries found. Try another family or scientific name.<br><span class="gu" lang="gu">મેળ ખાતી માહિતી મળી નથી. બીજું નામ લખો.</span></p>
 
-    <div class="note"><strong>Collection status:</strong> This is the first version of the library. Species entries currently link to the family guide; individual species profiles will be added only after their information and references are checked.</div>
+    <div class="note"><strong>Collection status:</strong> The library now includes one family guide and four individual species profiles. New entries should be added with checked botanical references and photo credits.</div>
   </main>
 
   <footer><strong>GSC Valod Green Campus</strong><br>Plant Information Series · Gujarati + English</footer>
@@ -103,13 +133,25 @@
     const cards = Array.from(document.querySelectorAll(".card"));
     const count = document.getElementById("resultCount");
     const empty = document.getElementById("emptyState");
+    const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
+    let activeFilter = "all";
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeFilter = button.dataset.filter;
+        filterButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+        filterPlants();
+      });
+    });
 
     function filterPlants() {
       const query = searchInput.value.trim().toLocaleLowerCase();
       let visible = 0;
       cards.forEach((card) => {
         const searchableText = (card.dataset.search + " " + card.textContent).toLocaleLowerCase();
-        const matches = searchableText.includes(query);
+        const matchesQuery = searchableText.includes(query);
+        const matchesType = activeFilter === "all" || card.dataset.type === activeFilter;
+        const matches = matchesQuery && matchesType;
         card.hidden = !matches;
         if (matches) visible += 1;
       });
