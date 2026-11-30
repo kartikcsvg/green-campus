@@ -10,6 +10,7 @@ A bilingual Gujarati and English plant-learning resource for the Green Campus in
 - General botanical characteristics and specimen-observation notes
 - External botanical references for further learning
 - Searchable plant library with Gujarati and English labels
+- Individual bilingual species profile for *Ipomoea purpurea*
 - QR destination is built relative to the current site location, so it works when hosted under a GitHub Pages project path
 
 ## Repository contents
@@ -19,6 +20,7 @@ A bilingual Gujarati and English plant-learning resource for the Green Campus in
 | `qr.html` | Landing page with a QR code and a direct link to the plant guide |
 | `convolvulaceae.html` | Gujarati and English educational guide to the Convolvulaceae family |
 | `plant-library.html` | Searchable bilingual library of current family and example entries |
+| `ipomoea-purpurea.html` | Gujarati and English species profile for *Ipomoea purpurea* |
 
 ## Run locally
 
