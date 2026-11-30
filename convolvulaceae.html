@@ -20,11 +20,15 @@
     .section{margin-top:42px}.section-head{margin-bottom:18px}.section-head span{color:var(--leaf);font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700}.section h2{font-family:"Playfair Display",serif;font-size:2rem;color:var(--forest);margin:5px 0}
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.info-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.info-card h3{margin:0 0 8px;color:var(--forest);font-size:1.08rem}.gu{font-family:"Noto Sans Gujarati",sans-serif}.info-card p{margin:0;color:var(--muted)}
     .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.fact{background:var(--mint);border-radius:14px;padding:16px}.fact strong{display:block;color:var(--forest);font-size:1.2rem}.fact small{color:var(--muted)}
+    .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .photo-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #183c2c0b}
+    .photo-card img{display:block;width:100%;height:220px;object-fit:cover;background:var(--mint)}
+    .photo-copy{padding:14px 16px}.photo-copy strong{display:block;color:var(--forest)}.photo-copy small{display:block;color:var(--muted);font-size:.78rem;line-height:1.5;margin-top:6px}.photo-copy a{color:var(--leaf)}
     .note{border-left:4px solid var(--gold);background:#fff8e9;padding:16px 18px;border-radius:0 12px 12px 0;color:#5d513e}
     .source-list{padding-left:20px;color:var(--muted)}.source-list a{color:var(--leaf);overflow-wrap:anywhere}
     .footer{background:var(--forest);color:#e7f1e9;text-align:center;padding:28px 18px}.footer strong{color:#fff}
     .lang-note{color:var(--muted);font-size:.9rem;margin-top:8px}
-    @media(max-width:700px){.hero{padding-bottom:68px}.hero-orbit{right:-180px;opacity:.5}.grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.intro{padding:22px}.hero-content{padding-top:48px}}
+    @media(max-width:700px){.hero{padding-bottom:68px}.hero-orbit{right:-180px;opacity:.5}.grid,.gallery{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.intro{padding:22px}.hero-content{padding-top:48px}.photo-card img{height:250px}}
   </style>
 </head>
 <body>
@@ -54,8 +58,18 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-head"><span>01 · Identification</span><h2>Key characteristics</h2></div>
+        <section class="section">
+      <div class="section-head"><span>01 · Photo gallery</span><h2>Family photo examples · કુળનાં ફોટા</h2></div>
+      <p class="lang-note">These are examples of different species in Convolvulaceae, not photographs of one single species. આ કુળની અલગ અલગ જાતિઓનાં ઉદાહરણો છે.</p>
+      <div class="gallery">
+        <figure class="photo-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ipomoea%20purpurea%20%28Convolvulaceae%29%20flower%201.JPG" alt="Purple flower of Ipomoea purpurea" loading="lazy"><figcaption class="photo-copy"><strong><em>Ipomoea purpurea</em> · Flower</strong><small>Photo: Magnus Manske · <a href="https://commons.wikimedia.org/wiki/File:Ipomoea_purpurea_(Convolvulaceae)_flower_1.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · CC BY-SA 2.5</small></figcaption></figure>
+        <figure class="photo-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ipomoea%20purpurea%20%28Convolvulaceae%29%20plant.JPG" alt="Ipomoea purpurea plant showing its growth habit" loading="lazy"><figcaption class="photo-copy"><strong><em>Ipomoea purpurea</em> · Plant</strong><small>Photo: Magnus Manske · <a href="https://commons.wikimedia.org/wiki/File:Ipomoea_purpurea_(Convolvulaceae)_plant.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · CC BY-SA 2.5</small></figcaption></figure>
+        <figure class="photo-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ipomoea%20nil%20%28L.%29%20Roth%20%286226163626%29.jpg" alt="Ipomoea nil morning glory from India" loading="lazy"><figcaption class="photo-copy"><strong><em>Ipomoea nil</em> · Morning glory</strong><small>Photo: Dinesh Valke · <a href="https://commons.wikimedia.org/wiki/File:Ipomoea_nil_(L.)_Roth_(6226163626).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · CC BY-SA 2.0</small></figcaption></figure>
+      </div>
+    </section>
+
+<section class="section">
+      <div class="section-head"><span>02 · Identification</span><h2>Key characteristics</h2></div>
       <div class="grid">
         <article class="info-card"><h3>Habit · સ્વરૂપ</h3><p>Members may be herbs, shrubs or twining / trailing plants. Some species are leafless parasites. Milky sap may be present in some members, but it is not universal.</p><p class="gu" lang="gu">આ કુળની વનસ્પતિઓ નાની વનસ્પતિ, ક્ષુપ અથવા ચઢતી અને ફેલાતી વેલ સ્વરૂપે હોઈ શકે છે. કેટલીક જાતિઓ પરોપજીવી અને પર્ણવિહિન હોય છે. કેટલીકમાં દૂધિયા રસ જોવા મળે છે, પરંતુ દરેકમાં નહીં.</p></article>
         <article class="info-card"><h3>Leaves · પર્ણ</h3><p>Leaves are usually alternate and simple. Their margins may be entire or lobed. Stipules are generally absent.</p><p class="gu" lang="gu">પર્ણો સામાન્ય રીતે એકાંતરિત અને સાદાં હોય છે. પર્ણકિનારી અખંડ અથવા ખંડિત હોઈ શકે છે. સામાન્ય રીતે ઉપપર્ણો હોતાં નથી.</p></article>
@@ -65,7 +79,7 @@
     </section>
 
     <section class="section">
-      <div class="section-head"><span>02 · Learning note</span><h2>How to observe a specimen</h2></div>
+      <div class="section-head"><span>03 · Learning note</span><h2>How to observe a specimen</h2></div>
       <div class="info-card">
         <ol>
           <li>Observe whether the stem is erect, trailing or twining.</li>
@@ -85,7 +99,7 @@
     </section>
 
     <section class="section">
-      <div class="section-head"><span>03 · References</span><h2>Sources & accuracy</h2></div>
+      <div class="section-head"><span>04 · References</span><h2>Sources & accuracy</h2></div>
       <div class="note">This is a general educational overview of the family, not a species-level identification or medical guide. Descriptions are simplified from botanical references; characteristics vary among genera and species.</div>
       <ul class="source-list">
         <li><a href="https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000547-2/general-information" target="_blank" rel="noopener noreferrer">Plants of the World Online – Kew Science: Convolvulaceae</a></li>
