@@ -17,7 +17,7 @@
     .hero-content{max-width:760px;padding-top:64px}.eyebrow{color:#d7e9d9;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.05;margin:14px 0}.hero p{max-width:650px;color:#e0eee4;font-size:1.08rem}.latin{font-style:italic;color:#d6e9d9}
     .hero-orbit{position:absolute;width:330px;height:330px;border:1px solid #ffffff25;border-radius:50%;right:8%;top:100px}.hero-orbit:before,.hero-orbit:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;inset:38px}.hero-orbit:after{inset:82px}
     main{max-width:1120px;margin:-36px auto 0;padding:0 22px 70px;position:relative}.intro{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 30px;box-shadow:0 16px 45px #183c2c12}
-    .section{margin-top:42px}.section-head{margin-bottom:18px}.section-head span{color:var(--leaf);font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700}.section h2{font-family:"Playfair Display",serif;font-size:2rem;color:var(--forest);margin:5px 0}
+    .section{margin-top:42px}.section-head{margin-bottom:18px}.section-head span{color:var(--leaf);font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700}.section h2{font-family:"Playfair Display",serif;font-size:clamp(1.55rem,4.5vw,2rem);line-height:1.25;color:var(--forest);margin:5px 0;overflow-wrap:anywhere}
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.info-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.info-card h3{margin:0 0 8px;color:var(--forest);font-size:1.08rem}.gu{font-family:"Noto Sans Gujarati",sans-serif}.info-card p{margin:0;color:var(--muted)}
     .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.fact{background:var(--mint);border-radius:14px;padding:16px}.fact strong{display:block;color:var(--forest);font-size:1.2rem}.fact small{color:var(--muted)}
     .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -28,7 +28,7 @@
     .source-list{padding-left:20px;color:var(--muted)}.source-list a{color:var(--leaf);overflow-wrap:anywhere}
     .footer{background:var(--forest);color:#e7f1e9;text-align:center;padding:28px 18px}.footer strong{color:#fff}
     .lang-note{color:var(--muted);font-size:.9rem;margin-top:8px}
-    @media(max-width:700px){.hero{padding-bottom:68px}.hero-orbit{right:-180px;opacity:.5}.grid,.gallery{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.intro{padding:22px}.hero-content{padding-top:48px}.photo-card img{height:250px}}
+    @media(max-width:700px){.section h2{max-width:100%;font-size:clamp(1.35rem,6vw,1.8rem)}.hero{padding-bottom:68px}.hero-orbit{right:-180px;opacity:.5}.grid,.gallery{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.intro{padding:22px}.hero-content{padding-top:48px}.photo-card img{height:250px}}
   </style>
 </head>
 <body>
@@ -58,7 +58,7 @@
       </div>
     </section>
 
-        <section class="section">
+        <section class="section" id="photo-gallery">
       <div class="section-head"><span>01 · Photo gallery</span><h2>Family photo examples · કુળનાં ફોટા</h2></div>
       <p class="lang-note">These are examples of different species in Convolvulaceae, not photographs of one single species. આ કુળની અલગ અલગ જાતિઓનાં ઉદાહરણો છે.</p>
       <div class="gallery">
