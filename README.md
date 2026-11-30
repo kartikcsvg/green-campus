@@ -46,3 +46,12 @@ Issues and pull requests for corrections, accessibility, documentation, and usef
 ## License
 
 No license has been added yet. Until the repository owner chooses and adds a license, the source code should not be assumed to be available for reuse, modification, or redistribution.
+
+## Photo credits
+
+The Convolvulaceae photo gallery links to files hosted by Wikimedia Commons. Please retain the author attribution and license links shown with each image when reusing or adapting the page:
+
+- Magnus Manske, *Ipomoea purpurea* flower and plant photographs — CC BY-SA 2.5.
+- Dinesh Valke, *Ipomoea nil* photograph — CC BY-SA 2.0.
+
+The images are examples of different species within the family, not a single-species photo set. See each linked Commons file page for full attribution and license terms.
