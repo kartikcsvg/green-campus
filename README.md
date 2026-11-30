@@ -1,49 +1,47 @@
 # Green Campus – GSC Valod
 
-A small web project for the Green Campus initiative at Government Science College, Valod. The current repository contains a QR-code landing page for the **Convolvulaceae (Morning Glory) plant family**.
+A bilingual Gujarati and English plant-learning resource for the Green Campus initiative at Government Science College, Valod.
 
-## Current status
+## Current features
 
-- [x] Responsive QR-code landing page in Gujarati and English
-- [x] QR code generated in the browser with QRCode.js
-- [ ] Publish the plant information page
-- [ ] Replace the placeholder GitHub Pages URL
-- [ ] Verify the QR code and direct information link after deployment
-
-> **Important:** The current `qr.html` file still uses the placeholder URL `https://yourusername.github.io/gsc-valod/convolvulaceae.html`. The linked `convolvulaceae.html` page is not yet present in this repository, so the QR code and direct link are not ready for public use.
+- Responsive QR-code landing page in Gujarati and English
+- QR code generated in the browser with QRCode.js
+- Convolvulaceae family information page with a modern botanical design
+- General botanical characteristics and specimen-observation notes
+- External botanical references for further learning
+- QR destination is built relative to the current site location, so it works when hosted under a GitHub Pages project path
 
 ## Repository contents
 
 | File | Description |
 | --- | --- |
-| `qr.html` | Gujarati/English landing page that generates a QR code for the plant information page |
+| `qr.html` | Landing page with a QR code and a direct link to the plant guide |
+| `convolvulaceae.html` | Gujarati and English educational guide to the Convolvulaceae family |
 
 ## Run locally
 
 1. Clone or download this repository.
-2. Open `qr.html` in a modern web browser.
-3. The QRCode.js library and Google Fonts are loaded from external CDNs, so an internet connection is required for those resources.
+2. Open `qr.html` in a modern browser to view the QR landing page.
+3. Open `convolvulaceae.html` to view the plant guide directly.
+4. An internet connection is needed for Google Fonts and the QRCode.js CDN library.
 
 ## Deploy with GitHub Pages
 
-1. Add the plant information page (planned filename: `convolvulaceae.html`).
-2. Edit `INFORMATION_PAGE_URL` in `qr.html` and replace the placeholder with the actual published page URL.
-3. In the repository, open **Settings → Pages**.
-4. Configure GitHub Pages to deploy from the `main` branch and the repository root.
-5. Wait for deployment, then open the published page and test both the QR code and the direct link on desktop and mobile.
+1. Open repository **Settings → Pages**.
+2. Under Build and deployment, select **Deploy from a branch**.
+3. Select the `main` branch and `/(root)`, then save.
+4. Wait for GitHub Pages to publish the site.
+5. Open the published `qr.html` page and test the QR code and direct information link on desktop and mobile.
 
-Do not print or distribute the QR code until it points to the real, published information page.
+The QR destination is calculated from the current page URL. This avoids hard-coding a username or repository URL.
 
-## Planned improvements
+## Botanical accuracy
 
-- Add the Convolvulaceae information page with reviewed plant information.
-- Add a clear project homepage and navigation as the project grows.
-- Test responsive layout, QR scanning, and keyboard accessibility.
-- Document image, text, and third-party library sources.
+The plant guide summarizes family-level characters. Characteristics can vary among genera and species. It is not a species-level identification, food-safety or medical guide. Consult the linked botanical references or a qualified botanist for precise identification.
 
 ## Contributions
 
-Issues and pull requests for bug fixes, accessibility, documentation, and useful plant-information improvements are welcome. Please describe the problem and the proposed change clearly.
+Issues and pull requests for corrections, accessibility, documentation, and useful plant-learning improvements are welcome. Please explain the proposed change and include supporting references for botanical edits.
 
 ## License
 
