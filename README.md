@@ -54,7 +54,7 @@ Issues and pull requests for corrections, accessibility, documentation, and usef
 
 ## License
 
-No license has been added yet. Until the repository owner chooses and adds a license, the source code should not be assumed to be available for reuse, modification, or redistribution.
+The original project source code is licensed under the MIT License. See the [`LICENSE`](LICENSE) file for the full terms. This license does not automatically apply to third-party assets, including Wikimedia Commons photographs, which remain subject to their individual licenses and attribution requirements. External libraries and fonts are subject to their own licenses and terms.
 
 ## Photo credits
 
